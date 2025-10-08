@@ -1,75 +1,91 @@
-# Backend of talk GPT
-<p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="200" alt="Nest Logo" /></a>
-</p>
+# EmoCare Backend (NestJS)
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
+Backend service for **Emotional Helper App (EmoCare)**, a project combining AI, IoT, and Computer Vision to detect emotions and provide real-time support for students under academic pressure.
 
-  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
-    <p align="center">
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
-<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
-<a href="https://coveralls.io/github/nestjs/nest?branch=master" target="_blank"><img src="https://coveralls.io/repos/github/nestjs/nest/badge.svg?branch=master#9" alt="Coverage" /></a>
-<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
-<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg"/></a>
-    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
-  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow"></a>
-</p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
+This repository contains the **server logic**, including integration with **OpenAI API** for conversational responses, **Google Text-to-Speech (TTS)** for voice feedback, and **Firebase** for secure data storage and authentication.
 
-## Description
+---
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+## Features
+- **Secure API endpoints** for handling chat and voice interactions.
+- **Integration with OpenAI API** to generate context-aware emotional support.
+- **Google TTS** for converting text-based responses into natural speech.
+- **Firebase Authentication & Firestore** integration for user and session management.
+- Modular, scalable architecture built with **NestJS + TypeScript**.
 
-## Installation
+---
 
+## Tech Stack
+- **Framework**: [NestJS](https://nestjs.com/) (TypeScript, Node.js)
+- **APIs**: OpenAI, Google Cloud Text-to-Speech
+- **Database / Infra**: Firebase (Auth + Firestore)
+- **Security**: Firebase Auth, environment-based secrets, access rules
+- **Tools**: Yarn, Docker (optional for deployment)
+
+---
+
+## Getting Started
+
+### 1. Clone repository
 ```bash
-$ yarn install
+git clone https://github.com/DanielaRochaMunoz/emocare-backend.git
+cd emocare-backend
 ```
 
-## Running the app
-
+### 2. Install dependencies
 ```bash
-# development
-$ yarn run start
-
-# watch mode
-$ yarn run start:dev
-
-# production mode
-$ yarn run start:prod
+yarn install
 ```
 
-## Test
+### 3. Configure environment variables
+Create a `.env` file in the root directory:
 
-```bash
-# unit tests
-$ yarn run test
-
-# e2e tests
-$ yarn run test:e2e
-
-# test coverage
-$ yarn run test:cov
+```ini
+OPENAI_API_KEY=your_api_key
+GOOGLE_TTS_KEY=your_api_key
+FIREBASE_API_KEY=your_api_key
 ```
 
-## Support
+### 4. Run the app
+Development mode:
+```bash
+yarn start:dev
+```
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+Production mode:
+```bash
+yarn start:prod
+```
 
-## Stay in touch
+---
 
-- Author - [Kamil Myśliwiec](https://kamilmysliwiec.com)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+## Testing
+
+Run unit tests:
+```bash
+yarn test
+```
+
+End-to-end tests:
+```bash
+yarn test:e2e
+```
+
+Coverage report:
+```bash
+yarn test:cov
+```
+
+---
+
+## Use Cases
+- Students facing academic stress or presentation anxiety.
+- Contextual emotional support via chat + voice.
+- Secure handling of sensitive data with Firebase rules.
+
+---
 
 ## License
+This project is MIT licensed.
 
-Nest is [MIT licensed](LICENSE).
-# tal_gpt_backend
+> Note: The backend was developed using NestJS, an open-source framework created by Kamil Myśliwiec under the MIT License.
