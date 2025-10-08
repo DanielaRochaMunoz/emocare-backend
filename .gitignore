@@ -1,0 +1,40 @@
+# ========== NODE & BUILD ==========
+node_modules/
+dist/
+.env
+
+# ========== LOGS ==========
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ========== TESTS ==========
+coverage/
+.nyc_output/
+
+# ========== SYSTEM ==========
+.DS_Store
+
+# ========== IDEs ==========
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# ========== VSCode ==========
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ========== PRIVATE KEYS & CONFIGS ==========
+firebaseKey.json
+talk-with-gpt-403918-6f07f72a2916.json
+bitsKey.json
